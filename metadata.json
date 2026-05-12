@@ -1,6 +1,0 @@
-{
-  "name": "Guess numbers",
-  "description": "A fun and interactive number guessing game built with React, Tailwind CSS, and Framer Motion.",
-  "requestFramePermissions": [],
-  "majorCapabilities": []
-}
